@@ -1,4 +1,4 @@
-Our website prototype project for Junior Project Fall Term.
+Our website prototype project for Junior Project Fall Term. Team Members: @james.l
 
 A game where you guess the country containing a city name that exists in both the USA and the unknown country. Wordle-like, a single problem per day.
 
