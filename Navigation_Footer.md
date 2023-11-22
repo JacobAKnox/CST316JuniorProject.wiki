@@ -1,1 +1,1 @@
-# Project Navigation
+# Wiki Navigation
