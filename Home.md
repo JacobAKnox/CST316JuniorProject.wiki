@@ -22,20 +22,21 @@ blah blah blah
 8. system shows statistics
 
 **Alternate flows:**
-1a: user has previously dismissed tutorial
+
+**1a:** user has previously dismissed tutorial
 1. User hits play
 2. Go to 4
 
-1b:  User has finished game for today
+**1b:**  User has finished game for today
 1. User hits play
 2. Go to 6
 
-1c: User is continuing a game
+**1c:** User is continuing a game
 1. User hits play
 2. System shows game with previous guesses and hints on the side
 3. Go to 5
 
-5a: User inputs incorrect guess
+**5a:** User inputs incorrect guess
 1. User inputs an incorrect guess
 2. System shows a hint and guess with cardinal direction to correct answer on the side
 3. Go to 5
