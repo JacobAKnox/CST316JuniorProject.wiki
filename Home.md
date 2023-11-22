@@ -11,15 +11,34 @@ blah blah blah
 
 # Use Case
 
-Main Flow:
-- Player navigates to the page and clicks play
-- System prompts with a tutorial
-- User acknowledges tutorial
-- System shows game
-- user inputs correct country or territory name
-- system shows country and city and score
-- user confirms
-- system shows statistics
+**Main Flow:**
+1. Player navigates to the page and clicks play
+2. System prompts with a tutorial
+3. User acknowledges tutorial
+4. System shows game
+5. user inputs correct country or territory name
+6. system shows country and city and score
+7. user confirms
+8. system shows statistics
+
+**Alternate flows:**
+1a: user has previously dismissed tutorial
+1. User hits play
+2. Go to 4
+
+1b:  User has finished game for today
+1. User hits play
+2. Go to 6
+
+1c: User is continuing a game
+1. User hits play
+2. System shows game with previous guesses and hints on the side
+3. Go to 5
+
+5a: User inputs incorrect guess
+1. User inputs an incorrect guess
+2. System shows a hint and guess with cardinal direction to correct answer on the side
+3. Go to 5
 
 # Meeting Notes
 
