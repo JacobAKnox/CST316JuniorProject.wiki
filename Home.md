@@ -4,11 +4,6 @@ A game where you guess the country containing a city name that exists in both th
 
 Implements one use case of the overall website concept.
 
-# Navigation
-blah blah blah
-
-blah blah blah
-
 # Use Case
 
 **Main Flow:**
@@ -42,5 +37,7 @@ blah blah blah
 3. Go to 5
 
 # Meeting Notes
+
+All meeting notes are listed below. Newest meeting notes at the top, oldest at the bottom.
 
 ## 211123
