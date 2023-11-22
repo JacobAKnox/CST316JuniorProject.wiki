@@ -2,10 +2,6 @@
 
 The project meeting notes are listed as links below, in chronological order, most recent at the top and oldest at the bottom
 
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Nov 21 2023][nov 21 2023]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[nov 21 2023]: https://github.com/JacobAKnox/CST316JuniorProject/wiki/Meeting-Notes-211123
