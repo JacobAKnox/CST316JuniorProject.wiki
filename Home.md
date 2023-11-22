@@ -1,4 +1,4 @@
-**Team Members:** Jacob Knox, James Lawrance, (rest of names ...)
+**Team Members:** Jacob Knox, James Lawrance, Joseph Ten Eyck, (rest of names ...)
 
 Our website prototype project for Junior Project Fall Term.
 
