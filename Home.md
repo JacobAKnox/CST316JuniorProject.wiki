@@ -57,6 +57,7 @@ All meeting notes are listed below. Newest meeting notes at the top, oldest at t
 
 - Think of additional user stores we might need
 - Jacob figures out how to import dataset to database
+- Joseph works on high-level sketch
 - Learn React, NextJS
 - If you want to get started on a story, assign yourself on the project board, feel free to begin building stuff
 
