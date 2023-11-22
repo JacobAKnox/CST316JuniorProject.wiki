@@ -53,4 +53,15 @@ All meeting notes are listed below. Newest meeting notes at the top, oldest at t
 - created user stories in "to-do" state of project board
 - assigned team members to items on project board
 
+**Before Next Meeting:**
+
+- Think of additional user stores we might need
+- Jacob figures out how to import dataset to database
+- Learn React, NextJS
+- If you want to get started on a story, assign yourself on the project board, feel free to begin building stuff
+
 **Next Meeting Agenda:**
+
+- Update from Jacob on getting data (might just put it in discord)
+- Finish up any additional user stories
+- Assign team members to user stories
