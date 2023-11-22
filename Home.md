@@ -9,10 +9,17 @@ blah blah blah
 
 blah blah blah
 
-# Use Cases
-blah blah blah
+# Use Case
 
-blah blah blah
+Main Flow:
+- Player navigates to the page and clicks play
+- System prompts with a tutorial
+- User acknowledges tutorial
+- System shows game
+- user inputs correct country or territory name
+- system shows country and city and score
+- user confirms
+- system shows statistics
 
 # Meeting Notes
 
