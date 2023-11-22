@@ -41,3 +41,14 @@ Implements one use case of the overall website concept.
 All meeting notes are listed below. Newest meeting notes at the top, oldest at the bottom.
 
 ## 211123
+
+**Work Done:**
+
+- detailed use case, alternate flows
+- created github project board
+- created github wiki, james maintains wiki
+- created user story template on project board
+- created user stories in "to-do" state of project board
+- assigned team members to items on project board
+
+**Next Meeting Agenda:**
