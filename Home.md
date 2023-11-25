@@ -42,6 +42,26 @@ Implements one use case of the overall website concept.
 
 All meeting notes are listed below. Newest meeting notes at the top, oldest at the bottom.
 
+## 251123
+
+**Work Done:**
+
+- Jacob added rest of user stories
+- Assigned Joseph to "Game Main Page" user story
+- Assigned Freddy to "Show Statistics and Score" user story
+- Assigned James to "Display Previous Guesses and Hints" user story
+- Assigned Jacob to "Submitted Guess" user story
+
+**Before Next Meeting:**
+
+- Get started working on your assigned user stories
+- Come prepared with questions/problems for next meeting
+
+**Next Meeting Agenda:**
+
+- Go over the work we've done so far
+- Go over problems we've encountered so far & any questions
+
 ## 211123
 
 **Work Done:**
@@ -66,23 +86,3 @@ All meeting notes are listed below. Newest meeting notes at the top, oldest at t
 - Update from Jacob on getting data (might just put it in discord)
 - Finish up any additional user stories
 - Assign team members to user stories
-
-## 251123
-
-**Work Done:**
-
-- Jacob added rest of user stories
-- Assigned Joseph to "Game Main Page" user story
-- Assigned Freddy to "Show Statistics and Score" user story
-- Assigned James to "Display Previous Guesses and Hints" user story
-- Assigned Jacob to "Submitted Guess" user story
-
-**Before Next Meeting:**
-
-- Get started working on your assigned user stories
-- Come prepared with questions/problems for next meeting
-
-**Next Meeting Agenda:**
-
-- Go over the work we've done so far
-- Go over problems we've encountered so far & any questions
