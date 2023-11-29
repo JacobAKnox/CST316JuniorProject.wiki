@@ -42,6 +42,26 @@ Implements one use case of the overall website concept.
 
 All meeting notes are listed below. Newest meeting notes at the top, oldest at the bottom.
 
+## 281123
+
+**Work Done:**
+
+- Looked over Figma of app UI
+(https://www.figma.com/file/rmOqAJqnxKIS2PgqbMbyzt/Junior-Project-1?type=design&node-id=0%3A1&mode=design&t=Ylz2Lt8ynOTQ0oeS-1)
+- UI notes & changes in #mock-ups as mockup_notes_1.txt
+- Switched database to MongoDB
+
+**Before Next Meeting:**
+
+- Have your user story done or almost done by next meeting
+
+**Next Meeting Agenda:**
+
+- Go over everyone's work
+- Make sure we merge work into Github repo properly
+- Assign remaining user stories
+- Go over revised Figma presentation
+
 ## 251123
 
 **Work Done:**
