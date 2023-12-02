@@ -42,6 +42,27 @@ Implements one use case of the overall website concept.
 
 All meeting notes are listed below. Newest meeting notes at the top, oldest at the bottom.
 
+## 021223
+
+**Work Done:**
+
+- Went over user story progress
+- Went over updated UI Figma
+- Went over infopanel data modification
+
+**Before Next Meeting:**
+
+- James add ability to modify infopanel via webpage
+- Install MongoDB
+- Try to have about half of a 2nd user story completed
+- When you complete a user story, make a post on discord letting everybody know
+- If you have problems, let everybody know ASAP so we can get them fixed
+
+**Next Meeting Agenda:**
+
+- Check on user stories
+- Resolve any problems with current work
+
 ## 281123
 
 **Work Done:**
