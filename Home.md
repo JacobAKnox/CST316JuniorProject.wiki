@@ -42,6 +42,23 @@ Implements one use case of the overall website concept.
 
 All meeting notes are listed below. Newest meeting notes at the top, oldest at the bottom.
 
+## 051223
+
+**Work Done:**
+
+- Database bug fixing
+- Went over user stories
+
+**Before Next Meeting:**
+
+- Aim to have all user stories implemented
+- If you're done/at a stopping point of your current user story, pick up a new one and work on it
+
+**Next Meeting Agenda:**
+
+- Check on user stories
+- Resolve any problems with current work
+
 ## 021223
 
 **Work Done:**
